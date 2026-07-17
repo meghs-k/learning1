@@ -1,6 +1,6 @@
 from app.calculator import add
 from app.calculator import subtract
-from app.divide import divide
+from app.calculator import divide
 
 
 def test_add():
