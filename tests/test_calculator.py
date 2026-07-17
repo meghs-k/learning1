@@ -11,3 +11,4 @@ def test_subtract():
 
 def test_divide():
     assert divide(6,2) == 3
+    assert divide(10,10) == 1
